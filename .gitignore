@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+# Raw logs and generated exports are local data, not source.
+logs/
+*.log
+*.xlsx
+!stock_names.xlsx
+
+.DS_Store
+Thumbs.db
